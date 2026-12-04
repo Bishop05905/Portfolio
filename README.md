@@ -1,11 +1,28 @@
 # Portfolio
 
-A portfolio for any employers or for school project
+Checklist:
 
-Technologies used: VScode, google, snipping tool, w3schools
+HTML
+  Html elements: Used in header, navbar, main, sections, and footer
+  Navbar
+  Images
+  Multimedia
+  Hyperlink
+  Download files
+  Form
 
-Key features: About me, Some projects, Skills, Resume, Email
+  CSS
+    External stylesheet
+    Selectors
+    Flexbox
+    Grid
+    Hover effects
+    Box model
 
-Use the links to see a specific part or scroll down to read it in order
-
-Live Link: 
+  JavaScript
+    External JavaScript file
+    Cariables
+    DOM slection
+    Dom Maniplulation
+    Event lister
+    Form Reset
