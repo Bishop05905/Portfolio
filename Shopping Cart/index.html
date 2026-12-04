@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Shopping Cart</title>
+
+    <!-- Tailwind CSS and daisyUI -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body class="bg-base-200 min-h-screen p-6">
+
+    <div class="max-w-xl mx-auto">
+
+        <h1 class="text-3xl font-bold text-center mb-6">
+            Smart Shopping Cart
+        </h1>
+
+        <div class="card bg-base-100 shadow-xl p-6">
+
+            <h2 class="text-xl font-bold mb-4">Products</h2>
+
+            <div class="flex justify-between items-center mb-3">
+                <p>Shirt - $20</p>
+                <button class="btn btn-primary"
+                    onclick="addItem('Shirt', 20)">Add</button>
+            </div>
+
+            <div class="flex justify-between items-center mb-3">
+                <p>Shoes - $50</p>
+                <button class="btn btn-primary"
+                    onclick="addItem('Shoes', 50)">Add</button>
+            </div>
+
+            <div class="flex justify-between items-center mb-3">
+                <p>Hat - $15</p>
+                <button class="btn btn-primary"
+                    onclick="addItem('Hat', 15)">Add</button>
+            </div>
+
+            <div class="flex justify-between items-center mb-3">
+                <p>Jacket - $60</p>
+                <button class="btn btn-primary"
+                    onclick="addItem('Jacket', 60)">Add</button>
+            </div>
+
+            <div class="divider"></div>
+
+            <h2 class="text-xl font-bold">Your Cart</h2>
+
+            <ul class="cart list-disc pl-6 my-4"></ul>
+
+            <p class="text-lg font-bold">
+                Total: $<span class="total">0</span>
+            </p>
+
+            <button class="btn btn-success mt-4"
+                onclick="budget()">Get Budget Suggestion</button>
+
+            <button class="btn btn-error mt-2"
+                onclick="resetCart()">Reset Cart</button>
+
+            <p class="message font-bold mt-4"></p>
+
+        </div>
+    </div>
+
+</body>
+</html>
