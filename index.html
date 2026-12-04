@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a class="logo" href="#home">My<span>Portfolio</span></a>
+
+            <ul class="navbar">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Home -->
+        <section id="home" class="hero">
+            <div>
+                <p class='eyebrow'>WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hi, I'm <span class="highlight">Ben Bishop</span></h1>
+
+                <h2>IT Student</h2>
+
+                <p>
+                    I am a student at Youngstown State University pursuing a degree in Information Technology. I have a passion for technology and enjoy learning 
+                    new skills in the field. This portfolio showcases my projects, skills, and experiences as I continue to grow in my IT career.
+                </p>
+
+                <a class="button" href="#projects">View My Work</a>
+                <a class="second button" href="#contact">Contact Me</a>
+            </div>
+
+            <img class="profile" src="assets/profile.jpg" alt="Profile Image">
+        </section>
+
+        <!-- About me -->
+         <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am a dedicated and enthusiastic IT student with a strong interest in technology and problem-solving. 
+                I have experience in various programming languages, web development, and IT support. 
+                My goal is to leverage my skills and knowledge to contribute to innovative projects and make a positive impact in the tech industry.
+            </p>
+            <p>
+                In my free time, I love exploring new technologies, and I love to expirement inside of different enviorments. I do play video games and I enjoy bowling.
+                I am always trying to keep up to date with the newest technologies and trends in the tech industry.
+                I am a quick learner and I am always looking for new challenges to improve my skills and knowledge.
+            </p>
+            <h2>Career Goals</h2>
+            <p>
+                My career goal is to open my own IT business and be able to work on all sorts of different projects. I want to be able to help people with technology problems
+                and provide ecxellent service. I wish to also be able to work on video production and editing for different clients.
+            </p>
+            <h2>Education</h2>
+            <h3>
+                Struthers High School - Graduated 2023 <br>
+                <blank> <br>
+                Youngstown State University - Senior
+            </blankh3>
+            <p strong>
+                Major: Information Technology<br>
+                Minor: Business
+            </p>
+        </section>
+
+        <!-- Skills -->
+         <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>Programming Languages: Python, Java, C++</li>
+                <li>Web Development: HTML, CSS, JavaScript</li>
+                <li>Database Management: SQL, MongoDB</li>
+                <li>Operating Systems: Windows, Linux</li>
+                <li>Networking: TCP/IP, DNS, DHCP</li>
+                <li>Video and Audio Editing</li>
+                <li>IT Support and Troubleshooting</li>
+            </ul>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects">
+            <h2>Projects</h2>
+            <p>Here are some of the projects I've worked on:</p>
+            <!-- Project items would go here -->
+
+             <!-- Video Production -->
+            <div class="project">
+                <h3>Video Project</h3>
+                <video controls>
+                    <source src="assets/Bishop_Project4_Final.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p>This is a video project I created as part of my coursework. The project showcases my ability to edit and correct mistakes during the video production process.</p>
+            </div>
+
+            <!-- Networking Project -->
+
+            <div class="project">
+                <h3>Networking Configuration</h3>
+                <img src="assets/networking_screenshot.png" alt="Networking Project Preview">
+                <p>This is a networking project I completed as part of my IT coursework. 
+                    The project involved setting up and configuring a network, including routers, switches, and the endpoint devices.
+                    You may download the project file to explore the configuration and settings used in this project.
+                </p>
+                <!-- Download project-->
+                <a class="button" href="assets/networking_project.pka" download>Download Project</a>
+            </div>
+
+            <!-- HTML Project -->
+            <div class="project">
+                <h3>HTML - CSS - JavaScript Project</h3>
+                <img src="assets/shopping_cart_screenshot.png" alt="Shopping Cart Project Preview">
+                <p>
+                    An interactive shopping cart using JavaScript, HTML, and CSS. 
+                    This project demonstrates my ability to create dynamic web applications and enhance user experience through interactive features.
+                </p>
+                <!-- Link to project-->
+                <a href="project_html/Shopping Cart/index.html" class="button">View Project</a>
+            </div>
+        </section>
+
+        <!-- Resume -->
+        <section id="resume">
+            <h2>Resume</h2>
+            <img src="assets/resume.png" alt="Resume Preview" class="resume-preview">
+            <p>You can download my resume <a href="assets/My Resume.pdf" target="_blank">here</a>.</p>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Feel free to reach out to me!</p>
+            <!-- Contact information would go here -->
+            <label for="email">Email:</label>
+            <p>brbishop02@student.ysu.edu</p>
+            <h2>Message Board</h2>
+            <p>Feel free to leave a message below!</p>
+            <form class="message_form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button class="button" type="submit">Submit</button>
+            </form>
+
+            <h3>Posted Messages:</h3>
+            <div class="message_board"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ben Bishop. Personal Portfolio</p>
+    </footer>
+
+</body>
+</html>
